@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch: {}   # 允许手动运行
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository layout
+        run: |
+          echo "Repo files:"
+          ls -la
+          test -f README.md
+          test -f LICENSE
+          test -d specs
+          test -d tasks
+          test -d src
