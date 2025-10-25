@@ -1,2 +1,3 @@
 # spec-kit-starter
-Starter repo for Spec Kit demos
+
+Full starter repo with specs, tasks, docs, configs, CI.
